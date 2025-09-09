@@ -98,3 +98,5 @@ class Dropdown {
         }
     }
 }
+
+export {Dropdown}
