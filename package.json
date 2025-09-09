@@ -1,5 +1,5 @@
 {
-  "name": "dropdown",
+  "name": "@0x_amor/dropdown",
   "version": "1.0.0",
   "description": "A simple dropdown menu npm package, created as a project in Oding Project",
   "main": "index.js",
@@ -10,8 +10,8 @@
     "type": "git",
     "url": "git+https://github.com/ZephyrAmmor/dropDown.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["dropdown", "UI", "vanilla","menu", "Odin"],
+  "author": "ZephyrAmmor",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/ZephyrAmmor/dropDown/issues"
