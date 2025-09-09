@@ -4,13 +4,17 @@ class Dropdown {
     constructor (button, eventType, parentNode, items, navigation, onSelectFunc) {
         this.list = parentNode
         this.list.setAttribute('tabindex', '-1')
-        this.list.classList.add('hidden')
+        this.list.style = 'display : none'
         this.onSelect = onSelectFunc
         for (let item of items) {
             this.addItemObject(item)
         }
         button.addEventListener(eventType, () =>{
-            this.list.classList.toggle('hidden')
+            if (this.list.style.display === 'none') {
+                this.list.style.display = 'none'
+            } else {
+                this.list.style.display = 'none'
+            }
             this.list.focus()
         })
         if (navigation && navigation.keyboardNavigation === true) {
@@ -83,14 +87,10 @@ class Dropdown {
         }
     }
     open () {
-        if (this.list.classList.contains('hidden')) {
-            this.list.classList.remove('hidden')
-        }
+        this.list.style.display = 'block'
     }
     close () {
-        if (!this.list.classList.contains('hidden')) {
-            this.list.classList.add('hidden')
-        }
+            this.list.sytle.display = 'none'
     }
     removeAllItems () {
         while (this.list && this.list.firstElementChild) {
